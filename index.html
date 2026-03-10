@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepshikha Shekhawat — Speaker Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a0f1e;
+    --deep: #060b17;
+    --accent: #00c8ff;
+    --accent2: #7b5ea7;
+    --gold: #f0b429;
+    --white: #f0f4ff;
+    --mid: #8899bb;
+    --card: #0d1628;
+    --border: rgba(0,200,255,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--deep);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── GRID BACKGROUND ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,200,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,200,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(6,11,23,0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--mid);
+    text-decoration: none;
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+
+  .nav-cta {
+    background: var(--accent);
+    color: var(--navy) !important;
+    padding: 8px 22px;
+    border-radius: 2px;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: #00a8d8 !important; color: var(--navy) !important; }
+
+  /* ── HERO ── */
+  #hero {
+    position: relative;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 120px 60px 80px;
+    gap: 60px;
+    overflow: hidden;
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(0,200,255,0.08) 0%, transparent 70%);
+    top: -100px; right: -200px;
+    pointer-events: none;
+  }
+  .hero-glow2 {
+    position: absolute;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(123,94,167,0.1) 0%, transparent 70%);
+    bottom: -100px; left: -100px;
+    pointer-events: none;
+  }
+
+  .hero-left { position: relative; z-index: 1; }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(0,200,255,0.08);
+    border: 1px solid rgba(0,200,255,0.2);
+    padding: 6px 16px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+  .hero-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.8rem, 5vw, 4.4rem);
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .name-accent {
+    display: block;
+    color: var(--accent);
+    position: relative;
+  }
+
+  .hero-title {
+    font-size: 0.9rem;
+    color: var(--mid);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .hero-bio {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: rgba(240,244,255,0.75);
+    max-width: 520px;
+    margin-bottom: 40px;
+  }
+
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 44px;
+  }
+
+  .badge {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 2px;
+    border: 1px solid;
+    font-weight: 500;
+  }
+  .badge-blue { border-color: rgba(0,200,255,0.3); color: var(--accent); background: rgba(0,200,255,0.05); }
+  .badge-purple { border-color: rgba(123,94,167,0.4); color: #b09fd8; background: rgba(123,94,167,0.08); }
+  .badge-gold { border-color: rgba(240,180,41,0.3); color: var(--gold); background: rgba(240,180,41,0.05); }
+
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--navy);
+    padding: 14px 32px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: #00a8d8; transform: translateY(-2px); }
+
+  .btn-secondary {
+    border: 1px solid rgba(0,200,255,0.3);
+    color: var(--accent);
+    padding: 14px 32px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { background: rgba(0,200,255,0.08); transform: translateY(-2px); }
+
+  /* ── HERO RIGHT: STATS CARD ── */
+  .hero-right {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .stats-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 36px;
+    position: relative;
+    overflow: hidden;
+  }
+  .stats-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.72rem;
+    color: var(--mid);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 6px;
+    display: block;
+  }
+
+  .affil-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 24px 36px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .affil-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--accent);
+    background: rgba(0,200,255,0.08);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+  .affil-text { font-size: 0.82rem; color: var(--mid); line-height: 1.5; }
+  .affil-text strong { color: var(--white); display: block; font-size: 0.9rem; }
+
+  /* ── SECTION COMMONS ── */
+  section { position: relative; z-index: 1; }
+
+  .section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 60px;
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    max-width: 60px;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.4;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .section-sub {
+    color: var(--mid);
+    font-size: 1rem;
+    max-width: 560px;
+    line-height: 1.7;
+    margin-bottom: 60px;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+    margin: 0 60px;
+    width: calc(100% - 120px);
+  }
+
+  /* ── TOPICS ── */
+  #topics { background: rgba(10,15,30,0.5); }
+
+  .topics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .topic-card {
+    background: var(--card);
+    padding: 40px 36px;
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: default;
+  }
+  .topic-card:hover {
+    border-color: rgba(0,200,255,0.35);
+    background: rgba(13,22,40,0.95);
+    transform: translateY(-4px);
+  }
+  .topic-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transform: scaleX(0);
+    transition: transform 0.3s;
+    transform-origin: left;
+  }
+  .topic-card:hover::before { transform: scaleX(1); }
+
+  .topic-icon {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    display: block;
+  }
+  .topic-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--white);
+  }
+  .topic-desc {
+    font-size: 0.85rem;
+    color: var(--mid);
+    line-height: 1.65;
+  }
+
+  /* ── SPEAKING ── */
+  #speaking { background: var(--deep); }
+
+  .engagements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .engagement-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 140px 1fr auto;
+    align-items: start;
+    gap: 40px;
+    padding: 32px 40px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .engagement-item:hover {
+    border-color: rgba(0,200,255,0.3);
+    background: rgba(13,22,40,0.9);
+  }
+
+  .engagement-item.upcoming {
+    border-left: 2px solid var(--accent);
+  }
+  .engagement-item.past {
+    border-left: 2px solid rgba(0,200,255,0.2);
+  }
+
+  .eng-date {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--mid);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding-top: 4px;
+  }
+  .eng-year {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .eng-main {}
+  .eng-conf {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .eng-talk {
+    font-size: 0.85rem;
+    color: var(--mid);
+    line-height: 1.5;
+    margin-bottom: 8px;
+    font-style: italic;
+  }
+  .eng-location {
+    font-size: 0.75rem;
+    color: rgba(136,153,187,0.6);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .eng-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 2px;
+    white-space: nowrap;
+    align-self: start;
+  }
+  .tag-upcoming { background: rgba(0,200,255,0.1); color: var(--accent); border: 1px solid rgba(0,200,255,0.25); }
+  .tag-past { background: rgba(136,153,187,0.08); color: var(--mid); border: 1px solid rgba(136,153,187,0.15); }
+  .tag-keynote { background: rgba(240,180,41,0.08); color: var(--gold); border: 1px solid rgba(240,180,41,0.2); }
+  .tag-panel { background: rgba(123,94,167,0.1); color: #b09fd8; border: 1px solid rgba(123,94,167,0.25); }
+
+  /* ── IMPACT ── */
+  #impact { background: rgba(10,15,30,0.6); }
+
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-bottom: 60px;
+  }
+
+  .impact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 36px 28px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .impact-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent2), var(--accent));
+  }
+
+  .impact-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .impact-desc {
+    font-size: 0.82rem;
+    color: var(--mid);
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* ── CREDENTIALS ── */
+  .creds-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+  }
+
+  .cred-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px 36px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: border-color 0.2s;
+  }
+  .cred-item:hover { border-color: rgba(0,200,255,0.3); }
+
+  .cred-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+    box-shadow: 0 0 12px rgba(0,200,255,0.5);
+  }
+
+  .cred-text {
+    font-size: 0.88rem;
+    color: var(--white);
+    line-height: 1.4;
+  }
+  .cred-text span {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--mid);
+    margin-top: 2px;
+  }
+
+  /* ── TALKS DETAIL ── */
+  #talks { background: var(--deep); }
+
+  .talks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+  }
+
+  .talk-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 40px;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .talk-card:hover {
+    border-color: rgba(0,200,255,0.3);
+    transform: translateY(-3px);
+  }
+
+  .talk-conf {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  .talk-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    color: var(--white);
+  }
+  .talk-excerpt {
+    font-size: 0.83rem;
+    color: var(--mid);
+    line-height: 1.7;
+  }
+  .talk-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    color: var(--accent);
+    text-decoration: none;
+    margin-top: 18px;
+    letter-spacing: 0.08em;
+    transition: gap 0.2s;
+  }
+  .talk-link:hover { gap: 10px; }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: var(--card);
+    border-top: 1px solid var(--border);
+  }
+
+  .contact-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .contact-left {}
+  .contact-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -0.02em;
+  }
+  .contact-desc {
+    color: var(--mid);
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 36px;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+  }
+  .contact-link:hover { color: var(--accent); }
+  .contact-link-icon {
+    width: 38px; height: 38px;
+    background: rgba(0,200,255,0.08);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .contact-right {
+    background: rgba(6,11,23,0.6);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-right::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+
+  .form-group { margin-bottom: 20px; }
+  .form-label {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid);
+    margin-bottom: 8px;
+  }
+  .form-input {
+    width: 100%;
+    background: rgba(0,200,255,0.04);
+    border: 1px solid var(--border);
+    color: var(--white);
+    padding: 12px 16px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    border-radius: 2px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .form-input:focus { border-color: rgba(0,200,255,0.4); }
+  .form-input::placeholder { color: rgba(136,153,187,0.4); }
+
+  textarea.form-input { resize: vertical; min-height: 110px; }
+
+  .form-submit {
+    width: 100%;
+    background: var(--accent);
+    color: var(--navy);
+    border: none;
+    padding: 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-submit:hover { background: #00a8d8; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    border-top: 1px solid var(--border);
+    padding: 28px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .footer-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: var(--accent);
+  }
+  .footer-copy {
+    font-size: 0.78rem;
+    color: var(--mid);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-left > * {
+    animation: fadeUp 0.7s ease forwards;
+    opacity: 0;
+  }
+  .hero-left > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero-left > *:nth-child(2) { animation-delay: 0.2s; }
+  .hero-left > *:nth-child(3) { animation-delay: 0.3s; }
+  .hero-left > *:nth-child(4) { animation-delay: 0.4s; }
+  .hero-left > *:nth-child(5) { animation-delay: 0.5s; }
+  .hero-left > *:nth-child(6) { animation-delay: 0.6s; }
+  .hero-right { animation: fadeUp 0.9s ease 0.4s forwards; opacity: 0; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    #hero { grid-template-columns: 1fr; padding: 120px 40px 80px; }
+    .hero-right { display: none; }
+    nav { padding: 20px 40px; }
+    .nav-links { gap: 24px; }
+    .section-inner { padding: 80px 40px; }
+    .topics-grid { grid-template-columns: repeat(2, 1fr); }
+    .impact-grid { grid-template-columns: repeat(2, 1fr); }
+    .talks-grid { grid-template-columns: 1fr; }
+    .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+    footer { padding: 28px 40px; }
+    .engagement-item { grid-template-columns: 100px 1fr auto; gap: 24px; padding: 28px 28px; }
+  }
+
+  @media (max-width: 640px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    #hero { padding: 100px 24px 60px; }
+    .section-inner { padding: 60px 24px; }
+    .topics-grid { grid-template-columns: 1fr; }
+    .impact-grid { grid-template-columns: repeat(2, 1fr); }
+    .creds-grid { grid-template-columns: 1fr; }
+    .engagement-item { grid-template-columns: 1fr; gap: 12px; }
+    .eng-date { display: flex; gap: 12px; align-items: center; }
+    .eng-year { font-size: 1.1rem; margin-bottom: 0; }
+    footer { flex-direction: column; gap: 8px; padding: 20px 24px; text-align: center; }
+    .stats-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">DS</a>
+  <ul class="nav-links">
+    <li><a href="#topics">Topics</a></li>
+    <li><a href="#speaking">Speaking</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#talks">Talks</a></li>
+    <li><a href="#contact" class="nav-cta">Book Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <div class="hero-left">
+    <div class="hero-tag">Available for Speaking Engagements</div>
+    <h1>
+      Deepshikha
+      <span class="name-accent">Shekhawat</span>
+    </h1>
+    <p class="hero-title">IEEE Senior Member · FIETE · Ex-ISRO · PMP Certified</p>
+    <p class="hero-bio">
+      Data strategy speaker and recognized expert in semiconductor supply chain operations, business intelligence, and predictive analytics. 12+ years transforming how Fortune 500 companies make decisions — from AMD to Applied Materials.
+    </p>
+    <div class="hero-badges">
+      <span class="badge badge-blue">Semiconductor Supply Chain</span>
+      <span class="badge badge-blue">Predictive Analytics</span>
+      <span class="badge badge-purple">Business Intelligence</span>
+      <span class="badge badge-purple">Data Architecture</span>
+      <span class="badge badge-gold">IEEE Senior Member</span>
+      <span class="badge badge-gold">FIETE</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">Invite Me to Speak</a>
+      <a href="#speaking" class="btn-secondary">Past Engagements</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">Conferences</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Continents</span>
+        </div>
+      </div>
+    </div>
+    <div class="affil-card">
+      <div class="affil-logo">AMD</div>
+      <div class="affil-text">
+        <strong>Business Intelligence Program Manager</strong>
+        Advanced Micro Devices · Dallas, Texas
+      </div>
+    </div>
+    <div class="affil-card">
+      <div class="affil-logo" style="font-size:0.8rem; padding: 8px 10px;">IEEE</div>
+      <div class="affil-text">
+        <strong>IEEE Senior Member · FIETE</strong>
+        Journal & Technical Research Paper Reviewer
+      </div>
+    </div>
+    <div class="affil-card">
+      <div class="affil-logo" style="font-size:0.75rem; padding:8px 10px; color: var(--gold); border-color: rgba(240,180,41,0.25); background: rgba(240,180,41,0.05);">UT Dallas</div>
+      <div class="affil-text">
+        <strong>M.S. IT & Management</strong>
+        3.97 GPA · Double Dean's Excellence Scholar
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section id="topics">
+  <div class="section-inner">
+    <div class="section-label">Speaking Topics</div>
+    <h2 class="section-title">What I Speak About</h2>
+    <p class="section-sub">Bridging the gap between complex technical systems and actionable business strategy — for audiences from engineers to C-suite executives.</p>
+
+    <div class="topics-grid">
+      <div class="topic-card">
+        <span class="topic-icon">🔗</span>
+        <div class="topic-name">Semiconductor Supply Chain</div>
+        <div class="topic-desc">Breaking down data silos, supplier performance frameworks, business continuity amid geopolitical uncertainty, and resilience strategies for volatile fab landscapes.</div>
+      </div>
+      <div class="topic-card">
+        <span class="topic-icon">📊</span>
+        <div class="topic-name">Predictive Analytics & BI</div>
+        <div class="topic-desc">Leveraging data science to unlock real-time insights into lead time, cost, and supplier KPIs — driving 10x faster decision-making and up to 10% procurement savings.</div>
+      </div>
+      <div class="topic-card">
+        <span class="topic-icon">🏗️</span>
+        <div class="topic-name">Data Architecture Strategy</div>
+        <div class="topic-desc">Building robust, scalable data pipelines that consolidate critical information and enable cross-functional transparency from shop floor to boardroom.</div>
+      </div>
+      <div class="topic-card">
+        <span class="topic-icon">🤖</span>
+        <div class="topic-name">AI & Automation in Operations</div>
+        <div class="topic-desc">Practical AI applications including KNIME workflows, Microsoft Fabric, Cursor IDE, and intelligent automation that cut manual reporting by 80%.</div>
+      </div>
+      <div class="topic-card">
+        <span class="topic-icon">🎯</span>
+        <div class="topic-name">Dynamic KPI Intelligence</div>
+        <div class="topic-desc">Redefining test and operational success metrics — building adaptive, context-aware KPI frameworks that predict, respond, and guide engineering decisions in real time.</div>
+      </div>
+      <div class="topic-card">
+        <span class="topic-icon">🛡️</span>
+        <div class="topic-name">Business Continuity & Resilience</div>
+        <div class="topic-desc">Comprehensive frameworks for proactive risk management, crisis response, and embedding data-driven intelligence into fab operations under rapid growth and disruption.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKING ENGAGEMENTS -->
+<section id="speaking">
+  <div class="section-inner">
+    <div class="section-label">Conference Record</div>
+    <h2 class="section-title">Speaking Engagements</h2>
+    <p class="section-sub">Invited talks, keynotes, and panels at leading semiconductor, data, and engineering conferences worldwide.</p>
+
+    <div class="engagements-list">
+
+      <!-- UPCOMING -->
+      <div class="engagement-item upcoming">
+        <div class="eng-date"><span class="eng-year">2026</span>Mar 11–12</div>
+        <div class="eng-main">
+          <div class="eng-conf">5th Pan American Semiconductor FAB Design, Build & Facility Operations Summit</div>
+          <div class="eng-talk">"Resilience and Business Continuity in a Volatile Fab Landscape"</div>
+          <div class="eng-location">📍 Phoenix, Arizona, USA</div>
+        </div>
+        <span class="eng-tag tag-upcoming">Upcoming</span>
+      </div>
+
+      <div class="engagement-item upcoming">
+        <div class="eng-date"><span class="eng-year">2026</span>Mar 17–18</div>
+        <div class="eng-main">
+          <div class="eng-conf">IEEE-USA Congressional Visits Day (CVD 2026)</div>
+          <div class="eng-talk">Advocating for federal S&T funding, small businesses & high-skilled immigration policy</div>
+          <div class="eng-location">📍 Washington, DC, USA · Capitol Hill</div>
+        </div>
+        <span class="eng-tag tag-upcoming">Upcoming</span>
+      </div>
+
+      <div class="engagement-item upcoming">
+        <div class="eng-date"><span class="eng-year">2026</span>Apr 15–16</div>
+        <div class="eng-main">
+          <div class="eng-conf">Excellence in Construction, Design & Engineering of Semiconductor Fabs for Americas</div>
+          <div class="eng-talk">"Resilience and Business Continuity" — Full Speaker Session</div>
+          <div class="eng-location">📍 Dallas, Texas, USA · Renaissance Dallas North Hotel</div>
+        </div>
+        <span class="eng-tag tag-upcoming">Upcoming</span>
+      </div>
+
+      <!-- PAST -->
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Nov 5–6</div>
+        <div class="eng-main">
+          <div class="eng-conf">4th Semiconductor Fab Construction Summit</div>
+          <div class="eng-talk">"Strengthening Resilience in Semiconductor Supply Chains Amid Global Shifts"</div>
+          <div class="eng-location">📍 Dallas, Texas, USA</div>
+        </div>
+        <span class="eng-tag tag-past">Speaker</span>
+      </div>
+
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Oct 7–9</div>
+        <div class="eng-main">
+          <div class="eng-conf">Semicon West</div>
+          <div class="eng-talk">Poster: "Toward an Autonomous Test Decision Center: A Vision for Context-Aware Engineering Intelligence" · Speaker Session: Dynamic KPI Intelligence in Semiconductor Operations</div>
+          <div class="eng-location">📍 Phoenix, Arizona, USA</div>
+        </div>
+        <span class="eng-tag tag-keynote">2 Sessions</span>
+      </div>
+
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Oct 2</div>
+        <div class="eng-main">
+          <div class="eng-conf">KNIME DataHop Dallas</div>
+          <div class="eng-talk">"Bridging Data Gaps: KNIME Workflows at AMD" + Panel: "The Future of Data Access and Analytics"</div>
+          <div class="eng-location">📍 Dallas, Texas, USA · <a href="https://www.knime.com/events/datahop-dallas-2025" target="_blank" style="color:var(--accent); text-decoration:none;">Recording Available ↗</a></div>
+        </div>
+        <span class="eng-tag tag-panel">Speaker + Panel</span>
+      </div>
+
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Sep 6</div>
+        <div class="eng-main">
+          <div class="eng-conf">Women in Tech Panel — Microsoft Fabric Tour at UTD</div>
+          <div class="eng-talk">Panelist on data strategy, business intelligence, and women in tech leadership</div>
+          <div class="eng-location">📍 University of Texas at Dallas, Richardson, TX</div>
+        </div>
+        <span class="eng-tag tag-panel">Panel</span>
+      </div>
+
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Jul 21–24</div>
+        <div class="eng-main">
+          <div class="eng-conf">CSCE 2025 — World Congress in Computer Science, Computer Engineering & Applied Computing</div>
+          <div class="eng-talk">"The Future is Integrated: Predictive Intelligence for Semiconductor Supply Chains"</div>
+          <div class="eng-location">📍 Luxor Hotel, Las Vegas, Nevada</div>
+        </div>
+        <span class="eng-tag tag-keynote">Invited Lecture</span>
+      </div>
+
+      <div class="engagement-item past">
+        <div class="eng-date"><span class="eng-year">2025</span>Jun 13–14</div>
+        <div class="eng-main">
+          <div class="eng-conf">5th International Conference on Intelligent Vision & Computing (ICIVC 2025)</div>
+          <div class="eng-talk">"Breaking Down Data Silos: Leveraging Predictive Analytics to Transform Semiconductor Supply Chains"</div>
+          <div class="eng-location">📍 ICFAI University, Dehradun, India · Soft Computing Research Society</div>
+        </div>
+        <span class="eng-tag tag-keynote">Invited Talk</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="section-inner">
+    <div class="section-label">Measurable Results</div>
+    <h2 class="section-title">Impact by the Numbers</h2>
+    <p class="section-sub">Real-world outcomes from implementing the data strategies and frameworks shared in my talks.</p>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-num">60%</div>
+        <div class="impact-desc">Reduction in component search time via structured supplier/parts hierarchies</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">80%</div>
+        <div class="impact-desc">Cut in manual reporting efforts through strategic automation</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">10x</div>
+        <div class="impact-desc">Faster decision-making through real-time operational dashboards</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">30%</div>
+        <div class="impact-desc">Acceleration in product development cycles</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">10%</div>
+        <div class="impact-desc">Procurement savings via predictive analytics and supplier optimization</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">25%</div>
+        <div class="impact-desc">Reduction in inventory waste through streamlined order management</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">F500</div>
+        <div class="impact-desc">Experience at AMD, Applied Materials, and Accenture</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">12+</div>
+        <div class="impact-desc">Years driving operational intelligence in the semiconductor industry</div>
+      </div>
+    </div>
+
+    <div class="section-label">Credentials</div>
+    <div class="creds-grid">
+      <div class="cred-item">
+        <div class="cred-dot"></div>
+        <div class="cred-text">IEEE Senior Member <span>Institute of Electrical and Electronics Engineers</span></div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-dot"></div>
+        <div class="cred-text">FIETE — Fellow, Institution of Electronics & Telecom Engineers <span>India's highest honor in electronics engineering</span></div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-dot" style="background:var(--gold); box-shadow: 0 0 12px rgba(240,180,41,0.4);"></div>
+        <div class="cred-text">PMP Certified — Project Management Professional <span>Project Management Institute</span></div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-dot" style="background:var(--gold); box-shadow: 0 0 12px rgba(240,180,41,0.4);"></div>
+        <div class="cred-text">Google · Tableau · IBM Certified <span>Data analytics and business intelligence platforms</span></div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-dot" style="background:var(--accent2); box-shadow: 0 0 12px rgba(123,94,167,0.4);"></div>
+        <div class="cred-text">M.S. Information Technology & Management <span>UT Dallas · 3.97 GPA · Double Dean's Excellence Scholar</span></div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-dot" style="background:var(--accent2); box-shadow: 0 0 12px rgba(123,94,167,0.4);"></div>
+        <div class="cred-text">Ex-ISRO — Indian Space Research Organization <span>Technical research and engineering background</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE TALKS -->
+<section id="talks">
+  <div class="section-inner">
+    <div class="section-label">Signature Talks</div>
+    <h2 class="section-title">Featured Presentations</h2>
+    <p class="section-sub">Each talk is grounded in 12+ years of real-world semiconductor operations experience — not theory.</p>
+
+    <div class="talks-grid">
+      <div class="talk-card">
+        <div class="talk-conf">Data Strategy · Semiconductor Supply Chain</div>
+        <div class="talk-title">Breaking Down Data Silos: Leveraging Predictive Analytics to Transform Semiconductor Supply Chains</div>
+        <div class="talk-excerpt">How intelligently designed data architecture can save millions and reduce time-to-market — by consolidating critical data, enabling real-time KPIs, and unlocking predictive insights into lead time, supplier performance, and cost.</div>
+      </div>
+      <div class="talk-card">
+        <div class="talk-conf">AI · Engineering Intelligence</div>
+        <div class="talk-title">Toward an Autonomous Test Decision Center: Context-Aware Engineering Intelligence</div>
+        <div class="talk-excerpt">A vision for a centralized, intelligent platform that turns scattered test data into real-time, role-specific insights — connecting ATE logs, wafer data, failure analysis, and field quality into one semantic pipeline.</div>
+      </div>
+      <div class="talk-card">
+        <div class="talk-conf">Resilience · Business Continuity</div>
+        <div class="talk-title">Resilience and Business Continuity in a Volatile Fab Landscape</div>
+        <div class="talk-excerpt">A comprehensive, practical resilience framework for semiconductor fabs navigating rapid growth and geopolitical uncertainty — covering proactive risk management, cost governance, and predictive crisis response.</div>
+      </div>
+      <div class="talk-card">
+        <div class="talk-conf">KPI Strategy · Operations</div>
+        <div class="talk-title">Redefining Test Success: Dynamic KPI Intelligence in Semiconductor Operations</div>
+        <div class="talk-excerpt">Moving beyond static pass/fail metrics to federated, ML-driven KPI systems that predict trend shifts, align with design intent, and connect test performance to business outcomes across the entire product lifecycle.</div>
+      </div>
+      <div class="talk-card">
+        <div class="talk-conf">Data Tools · Automation</div>
+        <div class="talk-title">Bridging Data Gaps: KNIME Workflows at AMD</div>
+        <div class="talk-excerpt">A practical walkthrough of real-world KNIME automation workflows deployed at AMD — demonstrating how no-code/low-code data pipelines can eliminate manual work and unlock operational transparency across supply chain teams.</div>
+      </div>
+      <div class="talk-card">
+        <div class="talk-conf">Future of Analytics</div>
+        <div class="talk-title">The Future is Integrated: Predictive Intelligence for Semiconductor Supply Chains</div>
+        <div class="talk-excerpt">Real-world strategies to unify critical data, define effective KPIs, and enable real-time insights into supplier performance and lead times — actionable guidance for building cross-functional data infrastructure that drives measurable outcomes.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="contact-title">Let's Build Something Together</h2>
+      <p class="contact-desc">
+        Available for keynotes, invited lectures, panel discussions, workshops, and executive briefings. I bring real-world semiconductor industry experience to every stage.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:deepshmba.gc@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          deepshmba.gc@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/deepshikha-shekhawat" target="_blank" class="contact-link">
+          <div class="contact-link-icon">in</div>
+          linkedin.com/in/deepshikha-shekhawat
+        </a>
+        <a href="https://www.knime.com/events/datahop-dallas-2025" target="_blank" class="contact-link">
+          <div class="contact-link-icon">▶</div>
+          Watch: KNIME DataHop Dallas Talk Recording
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <div class="form-group">
+        <label class="form-label">Your Name</label>
+        <input type="text" class="form-input" placeholder="Jane Smith">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Organization / Conference</label>
+        <input type="text" class="form-input" placeholder="IEEE Symposium 2026">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-input" placeholder="jane@conference.org">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Topic / Message</label>
+        <textarea class="form-input" placeholder="I'd like to invite you to speak at..."></textarea>
+      </div>
+      <button class="form-submit" onclick="alert('Thank you! Please also email deepshmba.gc@gmail.com directly to ensure a quick response.')">Send Invitation Request</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Deepshikha Shekhawat</div>
+  <div class="footer-copy">IEEE Senior Member · FIETE · Business Intelligence PM at AMD · Speaker</div>
+</footer>
+
+</body>
+</html>
